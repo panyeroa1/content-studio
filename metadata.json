@@ -1,0 +1,9 @@
+{
+  "name": "AI Content Creator Studio",
+  "description": "Professional AI tutorial and site review production portal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
